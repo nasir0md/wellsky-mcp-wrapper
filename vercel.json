@@ -1,6 +1,10 @@
 {
   "routes": [
     {
+      "src": "/mcp(?:/.*)?",
+      "dest": "/api/app.py"
+    },
+    {
       "src": "/api/mcp(?:/.*)?",
       "dest": "/api/app.py"
     }
